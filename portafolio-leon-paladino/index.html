@@ -6,6 +6,68 @@
   <meta name="description" content="Portafolio de edición de video de León Paladino.">
   <title>León Paladino | Editor de video</title>
   <link rel="stylesheet" href="./estilos.css">
+  <style>
+    #costos { padding-block: clamp(2.5rem, 7vw, 5.5rem); }
+    #costos h2 {
+      margin-bottom: clamp(1.25rem, 3vw, 2.25rem);
+      font-size: clamp(2.15rem, 6vw, 4rem);
+      line-height: 1.05;
+    }
+    .precios {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(.65rem, 2vw, 1.5rem);
+    }
+    .precios article {
+      padding: clamp(.75rem, 3vw, 2.5rem);
+      border: 1px solid #586646;
+      border-radius: 1rem;
+      background: linear-gradient(145deg, #272f23, #1c211c);
+    }
+    .precios h3 {
+      margin: 0;
+      font-size: clamp(1.05rem, 3.6vw, 2.35rem);
+      line-height: 1.15;
+      overflow-wrap: anywhere;
+    }
+    .precios p {
+      display: block;
+      width: fit-content;
+      max-width: 100%;
+      margin: clamp(.75rem, 2vw, 1.3rem) 0 0;
+      padding: .24em .42em;
+      border: 2px solid #efffbf;
+      border-radius: .25em;
+      background: #dbfa86;
+      color: #17210b;
+      font-size: clamp(1.05rem, 5.3vw, 3.5rem);
+      font-weight: 800;
+      letter-spacing: -.045em;
+      line-height: 1.05;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    @keyframes entrada-precio {
+      from { opacity: .25; transform: translateY(.65rem); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      @supports (animation-timeline: view()) {
+        .precios :is(h3, p) {
+          animation: entrada-precio linear both;
+          animation-timeline: view();
+          animation-range: entry 0% entry 100%;
+        }
+      }
+      @supports not (animation-timeline: view()) {
+        .precios h3 { animation: entrada-precio .55s ease-out both; }
+        .precios p { animation: entrada-precio .55s .12s ease-out both; }
+      }
+    }
+    @media (max-width: 24rem) {
+      nav { flex-wrap: wrap; padding-block: .85rem; }
+    }
+  </style>
 </head>
 <body>
   <header class="barra">

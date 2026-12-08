@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Video editing portfolio by León Paladino.">
+  <title>León Paladino | Video Editor</title>
+  <link rel="stylesheet" href="../estilos.css">
+  <link rel="alternate" hreflang="es-AR" href="../">
+  <link rel="alternate" hreflang="en-US" href="./">
+  <style>
+    .idiomas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .25rem;
+      padding: .2rem;
+      border: 1px solid var(--borde);
+      border-radius: .65rem;
+    }
+    .idiomas a { padding: .35rem .55rem; border-radius: .4rem; font-size: .875rem; }
+    .idiomas [aria-current] { background: var(--acento); color: var(--fondo); font-weight: 700; }
+    @media (max-width: 43rem) {
+      nav { flex-wrap: wrap; padding-block: .85rem; }
+      .navegacion { order: 1; flex-basis: 100%; flex-wrap: wrap; }
+    }
+    #costos { padding-block: clamp(2.5rem, 7vw, 5.5rem); }
+    #costos h2 {
+      margin-bottom: clamp(1.25rem, 3vw, 2.25rem);
+      font-size: clamp(2.15rem, 6vw, 4rem);
+      line-height: 1.05;
+    }
+    .precios {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(.65rem, 2vw, 1.5rem);
+    }
+    .precios article {
+      padding: clamp(.75rem, 3vw, 2.5rem);
+      border: 1px solid #586646;
+      border-radius: 1rem;
+      background: linear-gradient(145deg, #272f23, #1c211c);
+    }
+    .precios h3 {
+      margin: 0;
+      font-size: clamp(1.05rem, 3.6vw, 2.35rem);
+      line-height: 1.15;
+      overflow-wrap: anywhere;
+    }
+    .precios p {
+      display: block;
+      width: fit-content;
+      max-width: 100%;
+      margin: clamp(.75rem, 2vw, 1.3rem) 0 0;
+      padding: .24em .42em;
+      border: 2px solid #efffbf;
+      border-radius: .25em;
+      background: #dbfa86;
+      color: #17210b;
+      font-size: clamp(1.05rem, 5.3vw, 3.5rem);
+      font-weight: 800;
+      letter-spacing: -.045em;
+      line-height: 1.05;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    @keyframes entrada-precio {
+      from { opacity: .25; transform: translateY(.65rem); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      @supports (animation-timeline: view()) {
+        .precios :is(h3, p) {
+          animation: entrada-precio linear both;
+          animation-timeline: view();
+          animation-range: entry 0% entry 100%;
+        }
+      }
+      @supports not (animation-timeline: view()) {
+        .precios h3 { animation: entrada-precio .55s ease-out both; }
+        .precios p { animation: entrada-precio .55s .12s ease-out both; }
+      }
+    }
+    @media (max-width: 24rem) {
+      nav { flex-wrap: wrap; padding-block: .85rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="barra">
+    <nav class="contenedor" aria-label="Main navigation">
+      <a class="marca" href="#inicio">lyonmp4</a>
+      <div class="navegacion">
+        <a href="#videos">Samples</a>
+        <a href="#costos">Rates</a>
+        <a href="#contacto">Contact</a>
+      </div>
+      <div class="idiomas" role="group" aria-label="Language">
+        <a href="../" lang="es-AR" hreflang="es-AR">Español</a>
+        <a href="./" lang="en-US" aria-current="page">English</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="inicio" class="contenedor">
+    <section class="presentacion" aria-labelledby="nombre">
+      <h1 id="nombre">León Paladino<span aria-hidden="true">.</span></h1>
+      <p>I'm León Paladino, a video editor. I edit everything from gameplay videos, long-form content, and podcasts to Shorts, Reels, TikToks, and promotional videos. My goal is to turn each idea into a polished, engaging video that fits each client's style and needs.</p>
+    </section>
+
+    <section id="videos" class="seccion" aria-labelledby="titulo-videos">
+      <h2 id="titulo-videos">Editing Samples</h2>
+      <div class="videos">
+        <figure>
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/G6ao_YpK54A"
+            title="&quot;Volví a divertirme realmente&quot;: el giro detrás de Ameri y los Road Tapes"
+            loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+            allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+          <figcaption>"Volví a divertirme realmente": el giro detrás de Ameri y los Road Tapes</figcaption>
+        </figure>
+        <figure>
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/vjbA0GGXqy4"
+            title="RUMBO A ARENA 20 EN CLASH ROYALE | GAME #1"
+            loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+            allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+          <figcaption>RUMBO A ARENA 20 EN CLASH ROYALE | GAME #1</figcaption>
+        </figure>
+        <figure>
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/C3GjlHf_VqM"
+            title="From a £15 Timex to One Patek for Life"
+            loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+            allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+          <figcaption>From a £15 Timex to One Patek for Life</figcaption>
+        </figure>
+        <figure>
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/3glMKICdg9w"
+            title="How MrBeast Went From $100K to $1.5M Per Video"
+            loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+            allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+          <figcaption>How MrBeast Went From $100K to $1.5M Per Video</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="costos" class="seccion" aria-labelledby="titulo-costos">
+      <h2 id="titulo-costos">Editing Rates</h2>
+      <div class="precios">
+        <article>
+          <h3>Long-form Videos</h3>
+          <p>$8–$10 USD</p>
+        </article>
+        <article>
+          <h3>Shorts &amp; Reels</h3>
+          <p>$3–$5 USD</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion contacto" aria-labelledby="titulo-contacto">
+      <h2 id="titulo-contacto">Contact</h2>
+      <ul>
+        <li><a href="https://x.com/lyonmp4"><span>X</span>@lyonmp4</a></li>
+        <li><a href="mailto:leonpaladinobravo2008@gmail.com"><span>Email</span>leonpaladinobravo2008@gmail.com</a></li>
+        <li><a href="https://www.youtube.com/@lyonmp4"><span>YouTube</span>@lyonmp4</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
